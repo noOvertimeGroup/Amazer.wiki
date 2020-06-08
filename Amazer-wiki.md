@@ -1,6 +1,7 @@
 ## wiki 导航
 
 * [创建任务](https://github.com/noOvertimeGroup/Amazer/wiki/%E6%96%B0%E5%A2%9E%E4%BB%BB%E5%8A%A1)
+* [取消任务](https://github.com/noOvertimeGroup/Amazer/wiki/%E5%8F%96%E6%B6%88%E4%BB%BB%E5%8A%A1)
 
 ### version
 
