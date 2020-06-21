@@ -3,6 +3,7 @@
 * [创建任务](https://github.com/noOvertimeGroup/Amazer/wiki/%E6%96%B0%E5%A2%9E%E4%BB%BB%E5%8A%A1)
 * [取消任务](https://github.com/noOvertimeGroup/Amazer/wiki/%E5%8F%96%E6%B6%88%E4%BB%BB%E5%8A%A1)
 * [编辑任务](https://github.com/noOvertimeGroup/Amazer/wiki/%E7%BC%96%E8%BE%91%E4%BB%BB%E5%8A%A1)
+* [获取任务列表](https://github.com/noOvertimeGroup/Amazer/wiki/%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E7%9A%84%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8)
 * [回执说明](https://github.com/noOvertimeGroup/Amazer/wiki/%E7%B3%BB%E7%BB%9F%E5%9B%9E%E6%89%A7%E4%BF%A1%E6%81%AF%E4%BD%93)
 
 ### version
